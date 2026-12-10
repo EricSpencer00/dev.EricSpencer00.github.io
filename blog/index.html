@@ -4,7 +4,7 @@
 <title>Blog | Eric Spencer</title>
 <meta name="description" content="Writing by Eric Spencer on formal methods, LLMs, systems, and building things.">
 <meta name="author" content="Eric Spencer">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://ericspencer.us/blog/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -29,9 +29,6 @@
 <meta name="twitter:title" content="Blog | Eric Spencer">
 <meta name="twitter:description" content="Writing by Eric Spencer on formal methods, LLMs, systems, and building things.">
 <meta property="og:site_name" content="Eric Spencer">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap">
 <style>
 /* A custom property holds any value, so a hex fallback in the same block is
    overwritten, not skipped. @supports is what keeps oklch off browsers that
@@ -89,18 +86,20 @@ footer{margin-top:60px;border-top:1px solid var(--rule);padding-top:16px;font-fa
 @media(max-width:560px){.wrap{padding:36px 18px 80px}.post-d{display:none}}
 </style>
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://esm.run; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.github.com https://huggingface.co; object-src 'self'; base-uri 'self'; form-action 'self'"><link rel="stylesheet" href="/assets/css/portfolio.css?v=20260916">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://esm.run https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.github.com https://huggingface.co https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; object-src 'self'; base-uri 'self'; form-action 'self'"><link rel="stylesheet" href="/assets/css/portfolio.css?v=20260922">
 
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=20260922">
 </head><body class="portfolio-page"><div class="wrap">
 <h1 class="name-hero">Eric Spencer</h1>
 <div class="sub">blog</div>
-<nav class="top"><a href="/">index</a> &nbsp;&middot;&nbsp; <a href="/research/">publications</a> &nbsp;&middot;&nbsp; <a href="/projects/">projects</a> &nbsp;&middot;&nbsp; <a href="/cv/">cv</a></nav>
+<nav class="top"><a href="/">index</a> &nbsp;&middot;&nbsp; <a href="/research/">publications</a> &nbsp;&middot;&nbsp; <a href="/blog/" class="active">blog</a> &nbsp;&middot;&nbsp; <a href="/projects/">projects</a> &nbsp;&middot;&nbsp; <a href="/cv/">cv</a></nav>
 <hr>
 
 <h2>Posts</h2>
 
 <!-- POSTS_START -->
-<div class="post-row"><span class="post-d">2026-11-30</span><div class="post-body"><div class="post-title"><a href="/blog/formal-verification-is-not-formal-validation/">Formal Verification is Not Formal Validation</a></div><p class="post-desc">A verified spec proves the spec holds. Whether the spec says what you meant is a separate question, and a green checker run does not answer it.</p></div></div>
+<div class="post-row"><span class="post-d">2026-11-30</span><div class="post-body"><div class="post-title"><a href="/blog/formal-verification-is-not-formal-validation/">Formal Verification is Not Formal Validation</a></div><p class="post-desc">A verified spec proves the spec holds. It does not show the spec says what you meant, and a green checker run does not answer that.</p></div></div>
 
 <!-- POSTS_END -->
 
